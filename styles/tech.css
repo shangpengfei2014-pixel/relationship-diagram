@@ -1,0 +1,89 @@
+/* 科技风格 - Tech/Cyber */
+.node-zeng {
+    background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+    color: #000;
+    border-color: #00d4ff;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px 16px;
+    border-radius: 4px;
+    box-shadow: 0 0 20px rgba(0,212,255,0.5), 0 4px 15px rgba(0,0,0,0.3);
+    text-shadow: 0 0 5px rgba(0,212,255,0.5);
+    font-family: "SF Mono", "Monaco", "Consolas", monospace;
+}
+.node-family {
+    background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+    color: #000;
+    border-color: #ff6b35;
+    box-shadow: 0 0 10px rgba(255,107,53,0.3);
+}
+.node-female {
+    background: linear-gradient(135deg, #ff00ff 0%, #cc00cc 100%);
+    color: #fff;
+    border-color: #ff00ff;
+    box-shadow: 0 0 10px rgba(255,0,255,0.3);
+}
+.node-descendant {
+    background: linear-gradient(135deg, #bd00ff 0%, #9900cc 100%);
+    color: #fff;
+    border-color: #bd00ff;
+    box-shadow: 0 0 10px rgba(189,0,255,0.3);
+}
+.node-general {
+    background: linear-gradient(135deg, #00ff88 0%, #00cc6a 100%);
+    color: #000;
+    border-color: #00ff88;
+    box-shadow: 0 0 10px rgba(0,255,136,0.3);
+}
+.node-ally {
+    background: linear-gradient(135deg, #00ff00 0%, #00cc00 100%);
+    color: #000;
+    border-color: #00ff00;
+    box-shadow: 0 0 10px rgba(0,255,0,0.3);
+}
+.node-staff {
+    background: linear-gradient(135deg, #888888 0%, #666666 100%);
+    color: #fff;
+    border-color: #888;
+    box-shadow: 0 0 10px rgba(136,136,136,0.3);
+}
+.node-royal {
+    background: linear-gradient(135deg, #ff0000 0%, #cc0000 100%);
+    color: #fff;
+    border-color: #ff0000;
+    box-shadow: 0 0 15px rgba(255,0,0,0.4);
+}
+.node-enemy {
+    background: linear-gradient(135deg, #ff4444 0%, #cc0000 100%);
+    color: #fff;
+    border-color: #ff4444;
+    box-shadow: 0 0 15px rgba(255,68,68,0.4);
+}
+.node-taiping {
+    background: linear-gradient(135deg, #333333 0%, #000000 100%);
+    color: #ff0000;
+    border-color: #ff0000;
+    box-shadow: 0 0 10px rgba(255,0,0,0.2);
+}
+.node-teacher {
+    background: linear-gradient(135deg, #0088ff 0%, #0066cc 100%);
+    color: #fff;
+    border-color: #0088ff;
+    box-shadow: 0 0 10px rgba(0,136,255,0.3);
+}
+.diagram-bg {
+    background: linear-gradient(180deg, #0a0a0f 0%, #1a1a2e 50%, #0a0a0f 100%);
+    border: 1px solid #00d4ff;
+    box-shadow: 0 0 30px rgba(0,212,255,0.1);
+}
+.connection-solid {
+    stroke: #00d4ff;
+    stroke-width: 1.5;
+    filter: drop-shadow(0 0 3px rgba(0,212,255,0.5));
+}
+.connection-dashed {
+    stroke: #ff4444;
+    stroke-width: 1.5;
+    stroke-dasharray: 5,3;
+    filter: drop-shadow(0 0 3px rgba(255,68,68,0.5));
+}

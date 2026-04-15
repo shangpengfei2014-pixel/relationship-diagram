@@ -1,0 +1,61 @@
+{
+  "name": "relationship-diagram",
+  "description": "从文档中提取人物关系并生成可视化图谱，支持商务、古风、科技、手绘四种配色，输出HTML/PNG/PDF",
+  "version": "1.0.0",
+  "author": "Claude",
+  "entry": {
+    "prompt": "我来为你生成人物关系图谱。请提供：\n1. 文档路径（EPUB/PDF/TXT等）\n2. 主角姓名\n3. 画布比例（可选，默认9:16竖版）\n4. 配色风格（可选，默认商务：business/gufeng/tech/handdrawn）"
+  },
+  "parameters": {
+    "document": {
+      "type": "string",
+      "description": "文档路径",
+      "required": true
+    },
+    "protagonist": {
+      "type": "string",
+      "description": "主角姓名",
+      "required": true
+    },
+    "aspect_ratio": {
+      "type": "string",
+      "enum": ["9:16", "16:9", "1:1"],
+      "default": "9:16",
+      "description": "画布比例"
+    },
+    "style": {
+      "type": "string",
+      "enum": ["business", "gufeng", "tech", "handdrawn"],
+      "default": "business",
+      "description": "配色风格"
+    },
+    "max_characters": {
+      "type": "number",
+      "default": 200,
+      "description": "最大人物数量"
+    },
+    "output_formats": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["html", "png", "pdf"]
+      },
+      "default": ["html", "png"],
+      "description": "输出格式"
+    }
+  },
+  "workflow": [
+    "读取并解析文档",
+    "并行提取人物关系（家族/政治/军事/敌对/师友）",
+    "分类并确定人物层级",
+    "生成HTML可视化",
+    "生成PNG图片",
+    "可选：生成PDF"
+  ],
+  "files": {
+    "prompts": "~/.claude/skills/relationship-diagram/prompts/",
+    "templates": "~/.claude/skills/relationship-diagram/templates/",
+    "styles": "~/.claude/skills/relationship-diagram/styles/",
+    "scripts": "~/.claude/skills/relationship-diagram/scripts/"
+  }
+}

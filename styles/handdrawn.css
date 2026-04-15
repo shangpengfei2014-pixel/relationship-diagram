@@ -1,0 +1,98 @@
+/* 手绘风格 - Hand Drawn */
+.node-zeng {
+    background: #fff;
+    color: #333;
+    border: 3px solid #333;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 12px 18px;
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    box-shadow: 3px 3px 0 rgba(0,0,0,0.1);
+    font-family: "Comic Sans MS", "Chalkboard", "Marker Felt", cursive;
+}
+.node-family {
+    background: #fff9e6;
+    color: #333;
+    border: 2px solid #f4a460;
+    border-radius: 20px 10px 25px 8px / 8px 25px 10px 20px;
+    font-family: "Comic Sans MS", "Chalkboard", "Marker Felt", cursive;
+}
+.node-female {
+    background: #ffe6f0;
+    color: #333;
+    border: 2px solid #ff69b4;
+    border-radius: 15px 25px 10px 20px / 20px 10px 25px 15px;
+    font-family: "Comic Sans MS", "Chalkboard", "Marker Felt", cursive;
+}
+.node-descendant {
+    background: #f0e6ff;
+    color: #333;
+    border: 2px solid #9370db;
+    border-radius: 25px 15px 20px 10px / 10px 20px 15px 25px;
+    font-family: "Comic Sans MS", "Chalkboard", "Marker Felt", cursive;
+}
+.node-general {
+    background: #e6f7ff;
+    color: #333;
+    border: 2px solid #4169e1;
+    border-radius: 10px 20px 15px 25px / 25px 15px 20px 10px;
+    font-family: "Comic Sans MS", "Chalkboard", "Marker Felt", cursive;
+}
+.node-ally {
+    background: #e6ffe6;
+    color: #333;
+    border: 2px solid #32cd32;
+    border-radius: 20px 25px 8px 15px / 15px 8px 25px 20px;
+    font-family: "Comic Sans MS", "Chalkboard", "Marker Felt", cursive;
+}
+.node-staff {
+    background: #f0f0f0;
+    color: #333;
+    border: 2px solid #808080;
+    border-radius: 12px 18px 22px 14px / 14px 22px 18px 12px;
+    font-family: "Comic Sans MS", "Chalkboard", "Marker Felt", cursive;
+}
+.node-royal {
+    background: #fff5e6;
+    color: #333;
+    border: 3px solid #ff8c00;
+    border-radius: 18px 12px 24px 16px / 16px 24px 12px 18px;
+    font-family: "Comic Sans MS", "Chalkboard", "Marker Felt", cursive;
+}
+.node-enemy {
+    background: #ffe6e6;
+    color: #333;
+    border: 2px solid #dc143c;
+    border-radius: 22px 14px 18px 12px / 12px 18px 14px 22px;
+    font-family: "Comic Sans MS", "Chalkboard", "Marker Felt", cursive;
+}
+.node-taiping {
+    background: #e6e6e6;
+    color: #333;
+    border: 2px solid #333;
+    border-radius: 14px 22px 12px 18px / 18px 12px 22px 14px;
+    font-family: "Comic Sans MS", "Chalkboard", "Marker Felt", cursive;
+}
+.node-teacher {
+    background: #e6f2ff;
+    color: #333;
+    border: 2px solid #1e90ff;
+    border-radius: 16px 20px 14px 24px / 24px 14px 20px 16px;
+    font-family: "Comic Sans MS", "Chalkboard", "Marker Felt", cursive;
+}
+.diagram-bg {
+    background: #fffef8;
+    border: 3px solid #333;
+    box-shadow: 5px 5px 0 rgba(0,0,0,0.1);
+}
+.connection-solid {
+    stroke: #333;
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+.connection-dashed {
+    stroke: #666;
+    stroke-width: 2;
+    stroke-dasharray: 8,4;
+    stroke-linecap: round;
+}

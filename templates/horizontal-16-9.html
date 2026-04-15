@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{TITLE}}</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+            background: #ffffff;
+            min-height: 100vh;
+            padding: 15px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            padding: 15px 0;
+        }
+        h1 {
+            color: #1a1a2e;
+            font-size: 1.8em;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 0.85em;
+            margin-top: 5px;
+        }
+        .diagram-container {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16/9;
+            overflow: hidden;
+            {{DIAGRAM_BG_STYLE}}
+        }
+        svg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+        .connection {
+            fill: none;
+            opacity: 0.6;
+        }
+        .node {
+            position: absolute;
+            padding: 6px 12px;
+            border-radius: 15px;
+            font-size: 11px;
+            text-align: center;
+            cursor: pointer;
+            line-height: 1.3;
+            transform: translate(-50%, -50%);
+            white-space: nowrap;
+            font-weight: 500;
+            {{NODE_BASE_STYLE}}
+        }
+        .node:hover {
+            z-index: 100;
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        {{STYLE_CSS}}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>{{TITLE}}</h1>
+            <p class="subtitle">{{SUBTITLE}}</p>
+        </div>
+        <div class="diagram-container" id="diagram">
+            <svg id="svg-lines"></svg>
+            {{NODES_HTML}}
+        </div>
+    </div>
+    <script>
+        const connections = {{CONNECTIONS_JSON}};
+        function drawLines() {
+            const svg = document.getElementById('svg-lines');
+            svg.innerHTML = '';
+            connections.forEach(conn => {
+                const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+                line.setAttribute('x1', conn.from[0] + '%');
+                line.setAttribute('y1', conn.from[1] + '%');
+                line.setAttribute('x2', conn.to[0] + '%');
+                line.setAttribute('y2', conn.to[1] + '%');
+                line.setAttribute('class', 'connection connection-' + conn.type);
+                svg.appendChild(line);
+            });
+        }
+        window.addEventListener('load', drawLines);
+    </script>
+</body>
+</html>

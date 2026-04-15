@@ -1,0 +1,78 @@
+/* 古风风格 - Traditional Chinese */
+.node-zeng {
+    background: linear-gradient(135deg, #8b0000 0%, #a52a2a 100%);
+    color: #ffd700;
+    border-color: #8b0000;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(139,0,0,0.3);
+    font-family: "STKaiti", "KaiTi", "楷体", serif;
+}
+.node-family {
+    background: linear-gradient(135deg, #d4a574 0%, #c4956a 100%);
+    color: #4a3728;
+    border-color: #b8956a;
+    font-family: "STKaiti", "KaiTi", "楷体", serif;
+}
+.node-female {
+    background: linear-gradient(135deg, #ffb7c5 0%, #ff69b4 100%);
+    color: #8b008b;
+    border-color: #ff1493;
+    font-family: "STKaiti", "KaiTi", "楷体", serif;
+}
+.node-descendant {
+    background: linear-gradient(135deg, #dda0dd 0%, #da70d6 100%);
+    color: #4b0082;
+    border-color: #ba55d3;
+    font-family: "STKaiti", "KaiTi", "楷体", serif;
+}
+.node-general {
+    background: linear-gradient(135deg, #4682b4 0%, #5f9ea0 100%);
+    color: #fff;
+    border-color: #2f4f4f;
+    font-family: "STKaiti", "KaiTi", "楷体", serif;
+}
+.node-ally {
+    background: linear-gradient(135deg, #228b22 0%, #2e8b57 100%);
+    color: #fff;
+    border-color: #006400;
+    font-family: "STKaiti", "KaiTi", "楷体", serif;
+}
+.node-staff {
+    background: linear-gradient(135deg, #808080 0%, #696969 100%);
+    color: #fff;
+    border-color: #2f4f4f;
+    font-family: "STKaiti", "KaiTi", "楷体", serif;
+}
+.node-royal {
+    background: linear-gradient(135deg, #ffd700 0%, #ffa500 100%);
+    color: #8b0000;
+    border-color: #ff8c00;
+    font-family: "STKaiti", "KaiTi", "楷体", serif;
+}
+.node-enemy {
+    background: linear-gradient(135deg, #4b0082 0%, #483d8b 100%);
+    color: #fff;
+    border-color: #191970;
+    font-family: "STKaiti", "KaiTi", "楷体", serif;
+}
+.node-taiping {
+    background: linear-gradient(135deg, #2f4f4f 0%, #000000 100%);
+    color: #c0c0c0;
+    border-color: #1c1c1c;
+    font-family: "STKaiti", "KaiTi", "楷体", serif;
+}
+.node-teacher {
+    background: linear-gradient(135deg, #4169e1 0%, #0000cd 100%);
+    color: #fff;
+    border-color: #00008b;
+    font-family: "STKaiti", "KaiTi", "楷体", serif;
+}
+.diagram-bg {
+    background: linear-gradient(180deg, #faf0e6 0%, #f5f5dc 50%, #faf0e6 100%);
+    border: 2px solid #d4a574;
+}
+.connection-solid { stroke: #8b7355; }
+.connection-dashed { stroke: #a0826d; }
